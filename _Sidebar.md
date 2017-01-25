@@ -1,4 +1,4 @@
-# Sidebar can be good
+# Sidebars can be good
 
 Link to info 1  
 Link to info 2  
